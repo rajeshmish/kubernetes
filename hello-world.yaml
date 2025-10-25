@@ -4,6 +4,7 @@ metadata:
   name: hello-world-pod
   labels:
     app: hello-world
+    env: gitops-demo
 spec:
   containers:
   - name: nginx-container
